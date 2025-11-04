@@ -1,0 +1,5 @@
+requests>=2.25.1
+pandas>=1.2.0
+numpy>=1.19.0
+signalrcore>=0.9.3
+ta>=0.11.0

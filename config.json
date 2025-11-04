@@ -1,0 +1,36 @@
+{
+  "USERNAME": "tomalaughlin@gmail.com",
+  "API_KEY": "WiEsnZy8dqwFRWeSKLuS7NvcuzVfMoQjh1eqHz0idMw=",
+  "ACCOUNT_ID": null,
+  "account_name": "PRAC-V2-368756-19380014",
+  "symbol": "MNQZ5",
+  "contractId": "CON.F.US.MNQ.Z25",
+  "account_id": null,
+  "quantity": 1,
+  "renko_brick_size": 5,
+  "timeframe": "1s",
+  "log_level": "INFO",
+  "TEST_ORDER_MODE": false,
+
+  "strategy": {
+    "stoch_k": 3,
+    "stoch_d": 2,
+    "length_rsi": 50,
+    "length_stoch": 10,
+    "overbought": 99,
+    "oversold": 1,
+    "brick_stop_loss_factor": 3.5
+  },
+
+  "trade_executor": {
+    "enable_trailing_stop": true,
+    "flatten_on_reverse_renko": true,
+    "flatten_on_stoch_exit": true,
+    "max_position": 1
+  },
+
+  "bridge": {
+    "host": "127.0.0.1",
+    "port": 5678
+  }
+}
